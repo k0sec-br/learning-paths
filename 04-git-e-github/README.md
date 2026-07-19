@@ -48,7 +48,7 @@ Exercício depois: crie um repositório de estudos e escreva um README simples.
 
 ### Linux Journey
 
-Link: <https://linuxjourney.com/>
+Link: <https://labex.io/linuxjourney>
 
 O que ensina: terminal e comandos úteis para trabalhar com Git em ambientes Unix-like.
 

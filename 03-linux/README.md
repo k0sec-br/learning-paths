@@ -37,7 +37,7 @@ Pessoas que querem ganhar confiança no terminal e entender permissões, process
 
 ### Linux Journey
 
-Link: <https://linuxjourney.com/>
+Link: <https://labex.io/linuxjourney>
 
 O que ensina: fundamentos de Linux em módulos progressivos, incluindo terminal, permissões, processos, logs e rede.
 

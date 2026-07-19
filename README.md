@@ -39,7 +39,7 @@ Alguns recursos usados como referência:
 - [Cisco Networking Basics](https://www.netacad.com/courses/networking-basics)
 - [Cisco Packet Tracer](https://www.netacad.com/cisco-packet-tracer)
 - [Cisco Junior Cybersecurity Analyst Career Path](https://www.netacad.com/career-paths/cybersecurity)
-- [Linux Journey](https://linuxjourney.com/)
+- [Linux Journey](https://labex.io/linuxjourney)
 - [OverTheWire Bandit](https://overthewire.org/wargames/bandit/)
 - [TryHackMe Pre Security](https://tryhackme.com/path/outline/presecurity)
 - [PortSwigger Web Security Academy](https://portswigger.net/web-security)

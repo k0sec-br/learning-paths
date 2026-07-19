@@ -48,7 +48,7 @@ Exercício depois: explique com suas palavras o que é cliente, servidor e siste
 
 ### Linux Journey
 
-Link: <https://linuxjourney.com/>
+Link: <https://labex.io/linuxjourney>
 
 O que ensina: fundamentos de Linux, terminal, permissões, processos, logs e rede.
 
