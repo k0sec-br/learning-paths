@@ -1,0 +1,37 @@
+name: Melhoria de trilha
+description: Sugira melhoria em uma trilha de aprendizado.
+title: "learning-path: "
+labels:
+  - learning-path
+  - documentation
+  - beginner-friendly
+body:
+  - type: dropdown
+    id: path
+    attributes:
+      label: Trilha
+      options:
+        - 00 — Como começar
+        - 01 — Fundamentos de TI
+        - 02 — Redes
+        - 03 — Linux
+        - 04 — Git e GitHub
+        - 05 — Cibersegurança
+        - 06 — Laboratórios
+        - Glossário
+    validations:
+      required: true
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Sugestão
+      description: Descreva a melhoria proposta.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Fonte ou referência
+      description: Se houver, informe links oficiais ou materiais confiáveis.
+    validations:
+      required: false
